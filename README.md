@@ -22,7 +22,7 @@ I am a first-year BCA student, beginning my academic journey with a strong curio
 
 
 ## Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,c,python,Mysql,figma)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,c,python,mysql,figma,java)](https://skillicons.dev)
 
  ## 🏆 Achievements
 
